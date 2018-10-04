@@ -58,6 +58,17 @@ Read more [here](https://developer.mozilla.org/en-US/docs/Web/API/Range)
 SMPL.setCursorPos(document.body.children[0].childNodes[0], 0);
 ```
 
+### Code coloring
+Takes a string and gives some modified html - currently only supports javascript.
+
+**Signature:** `SMPL.color = function(text)`
+* text is the text to be sorted
+
+**Example:**
+```
+SMPL.color('console.log("Hello World!")') // -> 'console.<span class="func">log</span>(<span class="str">"Hello World!"</span>)'
+```
+
 ### One extra kind of useful thing, the Async class
 You can now use the constructor `AsyncFunction` in javascript - it works _exactly_ the same as how `Function` does, it just runs asynchronously when called.
 
